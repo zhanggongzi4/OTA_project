@@ -1,0 +1,10 @@
+# Build outputs
+*.o
+*.elf
+*.map
+
+# Local editor files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
